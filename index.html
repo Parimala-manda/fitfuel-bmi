@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitFuel - BMI Snack Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>FitFuel Hyderabad 🥜</h1>
+<p class="tagline">Height & Weight ivvu, nee body ki set ayye snack cheptham</p>
+<div class="calculator">
+<input type="number" id="height" placeholder="Height in cm - Ex: 165">
+<input type="number" id="weight" placeholder="Weight in kg - Ex: 60">
+<button onclick="calculateBMI()">Check My Snack</button>
+<button class="skip" onclick="showAllProducts()">Skip, Show All Snacks</button>
+</div>
+<div id="result"></div>
+<div id="products"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
